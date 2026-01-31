@@ -1,0 +1,8 @@
+{
+  "name": "LogiCheck - Sistema de Inspección Logística",
+  "description": "Aplicación profesional para el control y seguimiento de inspecciones físicas de unidades de transporte al entrar y salir del patio de maniobras.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
