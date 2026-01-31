@@ -1,8 +1,0 @@
-
-{
-  "name": "Logistics Inspect Pro",
-  "description": "Professional vehicle inspection management system for logistics companies, featuring digital checklists, multimedia evidence, and PDF report generation.",
-  "requestFramePermissions": [
-    "camera"
-  ]
-}
